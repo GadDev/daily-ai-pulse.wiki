@@ -2,9 +2,9 @@
 
 > **Workflow reference · checked 22 October 2026** against the current `GadDev/daily-ai-pulse` repository contracts, GitHub Actions workflows and ChatGPT scheduled-task configuration. This documents how the **daily news** publication workflow operates; it is not an instruction to trigger a run.
 
-![Daily AI Pulse daily news orchestrator — research, editorial preparation, draft PR, human merge and Firebase deployment](https://raw.githubusercontent.com/GadDev/daily-ai-pulse/main/docs/diagrams/daily-ai-pulse-orchestrator.svg)
+![Daily AI Pulse daily news orchestrator — research, editorial preparation, draft PR, human merge and Firebase deployment](https://raw.githubusercontent.com/wiki/GadDev/daily-ai-pulse/images/daily-ai-pulse-publishing-workflow.png)
 
-*The diagram is available as an editable [SVG](https://github.com/GadDev/daily-ai-pulse/blob/main/docs/diagrams/daily-ai-pulse-orchestrator.svg). The wiki diagram link becomes live after the companion documentation PR is merged into `main`.*
+*The diagram is available as an image in the [wiki images directory](https://github.com/GadDev/daily-ai-pulse.wiki/blob/master/images/daily-ai-pulse-publishing-workflow.png).*
 
 ## At a glance
 

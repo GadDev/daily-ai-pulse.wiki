@@ -10,6 +10,8 @@ Daily AI Pulse is an independent, evidence-led publication for software engineer
 
 ## From research to publication
 
+![Editorial notes and research papers moving through an arch toward publication.](https://raw.githubusercontent.com/wiki/GadDev/daily-ai-pulse/images/from-notes-to-publication.png)
+
 ![Illustrated Daily AI Pulse workflow: editorial research, candidate decisions and illustration review lead to a draft pull request, human approval and Firebase Hosting.](https://raw.githubusercontent.com/wiki/GadDev/daily-ai-pulse/images/daily-ai-pulse-publishing-workflow.png)
 
 *Editorial workflow illustration, updated October 2026. The illustration summarizes the process; the [detailed orchestrator reference](https://github.com/GadDev/daily-ai-pulse/wiki/Daily-AI-Pulse-Orchestrator) explains the exact rules, decision branches and checks.*
